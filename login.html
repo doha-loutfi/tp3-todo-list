@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connexion</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-connexion">
+  <main class="carte">
+    <h1>Connexion</h1>
+    <form id="formulaire" novalidate>
+      <label for="username">Nom d'utilisateur</label>
+      <input type="text" id="username" autocomplete="username">
+
+      <label for="password">Mot de passe</label>
+      <input type="password" id="password" autocomplete="current-password">
+      <p id="erreur-password" class="erreur" aria-live="polite"></p>
+
+      <button type="submit" id="bouton">Se connecter</button>
+    </form>
+    <p id="message" aria-live="polite"></p>
+    <p class="aide">Mot de passe de test : <code>javascript2026</code></p>
+  </main>
+  <script src="js/login.js"></script>
+</body>
+</html>
